@@ -2,6 +2,9 @@
 description: Look at the user's screen and answer out loud. Use when the user says /look, "look at my screen", "can you see this" or similar.
 ---
 
+Be quick: no preamble, no extra checks. Add `-All` to the first command only if
+the user wants every monitor.
+
 1. Take the picture:
    `powershell -NoProfile -ExecutionPolicy Bypass -File "$HOME/.claude/skills/look/look.ps1"`
 2. Read the file it prints.

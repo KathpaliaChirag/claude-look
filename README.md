@@ -18,7 +18,8 @@ Voice input is part of Claude Code itself and needs a claude.ai sign-in.
 
 ## Good to know
 
+- It captures the monitor your mouse is on.
 - One screenshot each time you ask. It is not a live stream.
 - The picture is sent to Claude as part of your conversation, so close anything
   private first.
-- It is saved as `%TEMP%\claude-look.png` and replaced the next time.
+- It is saved as `%TEMP%\claude-look.jpg` and replaced the next time.
